@@ -1,0 +1,1 @@
+After running train_model.py and streamlit run app.py, save screenshots here (for example: model_evaluation.png and streamlit_app.png).
